@@ -1,0 +1,16 @@
+From: "Accounts Dept" <billing@quick-invoices.click>
+To: you@example.com
+Subject: Invoice 88231 overdue - final notice
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b1"
+
+--b1
+Content-Type: text/plain; charset=utf-8
+
+Hello user, please see the attached invoice. Payment failed. Pay immediately via https://bit.ly/3xYzInv
+--b1
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="Invoice_88231.pdf.exe"
+
+AAAA
+--b1--

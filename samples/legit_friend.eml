@@ -1,0 +1,7 @@
+From: Sam Lee <sam.lee@gmail.com>
+To: you@example.com
+Subject: Dinner Saturday?
+Authentication-Results: mx.google.com; spf=pass; dkim=pass; dmarc=pass
+Content-Type: text/plain; charset=utf-8
+
+Hey! Are you free for dinner Saturday around 7? Thinking of trying the new place downtown.

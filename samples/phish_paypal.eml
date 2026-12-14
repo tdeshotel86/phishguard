@@ -1,0 +1,12 @@
+From: "PayPal Security" <security@paypa1-support.xyz>
+Reply-To: help@verify-desk.top
+To: you@example.com
+Subject: URGENT: Your account has been suspended
+Authentication-Results: mx.google.com; spf=fail smtp.mailfrom=paypa1-support.xyz; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body><p>Dear customer,</p>
+<p>We noticed unusual activity. Your account has been suspended. You must verify your account within 24 hours or it will be closed.</p>
+<p><a href="http://192.168.44.10/paypal/login.php">https://www.paypal.com/signin</a></p>
+<p>Please enter your password to restore access.</p></body></html>

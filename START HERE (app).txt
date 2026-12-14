@@ -1,0 +1,28 @@
+PHISHGUARD for Windows  -  by Total Care Squad (www.totalcaresquad.com)
+=====================================================================
+
+PhishGuard watches your Gmail and moves emails that look like phishing
+into a Gmail folder called "PhishGuard". It never deletes anything.
+Nothing else to install.
+
+1. Double-click PhishGuard.exe.
+   If Windows says "Windows protected your PC", click More info > Run anyway.
+   PhishGuard installs itself and adds a shortcut to your Desktop.
+
+2. Make a Gmail App Password (Gmail won't let apps use your normal password).
+   Click "Get an App Password" in the PhishGuard window, or go to
+   https://myaccount.google.com/apppasswords
+   (2-Step Verification must be on.) Type PhishGuard, click Create,
+   and copy the 16-letter password.
+
+3. In the PhishGuard window, enter your Gmail address, paste the App Password,
+   and click "Save and turn on". Done.
+
+Wrong call? Drag the email from the PhishGuard folder back to your Inbox.
+PhishGuard will remember and leave it alone.
+
+To remove it: Start menu > Uninstall PhishGuard.
+
+Your App Password is stored only on your PC, in Windows Credential Manager.
+PhishGuard looks for warning signs and can miss new tricks, so use it as an
+extra layer of protection, not a guarantee.
